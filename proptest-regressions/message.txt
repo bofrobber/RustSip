@@ -1,0 +1,8 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc 7764e4f2310d5cd8ddf323fa1370a7e6c6330ce1164ebc0059ad91c976663865 # shrinks to message = SipMessage { start_line: Request(RequestLine { method: REGISTER, uri: Uri { scheme: "sip", user: None, host: "a.aa", port: None, parameters: {}, headers: {} }, version: Version { major: 1, minor: 0 } }), headers: HeaderMap { headers: {"to": [HeaderValue { value: "<sip:0@a.aa>", parameters: {"tag": Some("_-0A0aaa")} }], "call-id": [HeaderValue { value: "Aa0AA0a0", parameters: {} }], "from": [HeaderValue { value: "<sip:A@a.aa>", parameters: {"tag": Some("_-A_0a0A")} }], "via": [HeaderValue { value: "SIP/2.0/UDP a.aa:5060", parameters: {} }], "cseq": [HeaderValue { value: "1 REGISTER", parameters: {} }]} }, body: Some([128]) }
+cc 9ce7245c77dd11c71b6a14e62bc2e26c6ee68a42e8dc41a6070dbb79b16c6f04 # shrinks to message = SipMessage { start_line: Response(ResponseLine { version: Version { major: 1, minor: 0 }, status_code: 100, reason_phrase: " " }), headers: HeaderMap { headers: {"call-id": [HeaderValue { value: "-_0A_00A", parameters: {} }], "to": [HeaderValue { value: "<sip:a@a.aa>", parameters: {"tag": Some("aaaA-Aa0")} }], "via": [HeaderValue { value: "SIP/2.0/UDP a.aa:5060", parameters: {} }], "cseq": [HeaderValue { value: "1 INVITE", parameters: {} }], "from": [HeaderValue { value: "<sip:-@a.aa>", parameters: {"tag": Some("Aa0AA_0A")} }]} }, body: None }
